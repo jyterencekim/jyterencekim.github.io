@@ -276,7 +276,7 @@ Not necessarily in order of preference
 - Elizaveta - Armies Of Your Heart
 - 권은비 - The Flash
 - 빛과 소금 - 샴푸의 요정
-- Infinite Flow - Rainbow
+- Infinite Flow - Rainbow (feat. Tablo, 김종완 of Nell)
 - Bonnie Tyler - Total Eclipse of the Heart
 - ญาญ่าญิ๋ง / VIIS - เจ็บนิด…นิด
 - Fleetwood Mac - Go your own way
