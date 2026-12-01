@@ -284,3 +284,4 @@ Not necessarily in order of preference
 - Amy Macdonald - This is the Life
 - f5ve - I Choose You
 - 데자뷰(DEJAVU) - Run
+- Karma - Amore mio (자밀라 - 오빠 미워)
