@@ -285,3 +285,7 @@ Not necessarily in order of preference
 - f5ve - I Choose You
 - 데자뷰(DEJAVU) - Run
 - Karma - Amore mio (자밀라 - 오빠 미워)
+
+## videos
+
+- [신숙옥 - 세상이 나를 미워해도 내 삶까지 미워하지 않는 법, 재일교포 3세의 통쾌한 이야기 (세바시 인생질문)](https://www.youtube.com/watch?v=MVdQi46oCNM) · [2026-12-02](/posts/misc/2026-12-02/)
