@@ -34,6 +34,9 @@ node_modules
 # raw drafts (not for publishing)
 raw/
 
+# incremental LP metadata cache
+.lp-cache/
+
 # spotify token cache (secret) — written by scripts/spotify-playlist.py (spotipy)
 # WARNING: this file is still TRACKED and already pushed to origin/master, so this
 # rule does nothing for it yet. required manual steps, in order:

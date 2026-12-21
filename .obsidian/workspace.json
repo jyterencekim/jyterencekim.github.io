@@ -1,0 +1,198 @@
+{
+  "main": {
+    "id": "403624df1b7d3165",
+    "type": "split",
+    "children": [
+      {
+        "id": "e31a1ca3e242079c",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "1c82af3824831409",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "src/data/blog/thoughts/2026-12-02-내가-별난-걸-알아줬으면-좋겠다는-마음.md",
+                "mode": "source",
+                "source": true
+              },
+              "icon": "lucide-file",
+              "title": "2026-12-02-내가-별난-걸-알아줬으면-좋겠다는-마음"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "5768f5d6e8e48e70",
+    "type": "split",
+    "children": [
+      {
+        "id": "7b450671d7dcc421",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "09cf27cb048babce",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "e950adb7d805beab",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "d2b03796c0c875b7",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "63d57037c16672cb",
+    "type": "split",
+    "children": [
+      {
+        "id": "079deab4fca1719b",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "d1576ee5d16b6966",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "src/data/blog/thoughts/2026-12-02-내가-별난-걸-알아줬으면-좋겠다는-마음.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks"
+            }
+          },
+          {
+            "id": "23f62a3a9bbe3654",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "src/data/blog/garnet-crow/2023-04-10-garnet-crow-senijouno.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links"
+            }
+          },
+          {
+            "id": "05f96bc09583375d",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "4e375c4bd12ebc76",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "7f47a4d99e9aae84",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "src/data/blog/garnet-crow/2023-04-10-garnet-crow-senijouno.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false
+    }
+  },
+  "active": "09cf27cb048babce",
+  "lastOpenFiles": [
+    "src/data/blog/thoughts/2026-12-09-ai.md",
+    "src/data/blog/thoughts/2026-12-02-내가-별난-걸-알아줬으면-좋겠다는-마음.md",
+    "src/data/blog/thoughts/2026-12-09-ai.md.md",
+    "src/data/blog/garnet-crow/2023-04-10-garnet-crow-senijouno.md",
+    "public/assets/1591599901445_20200608160501.pdf"
+  ]
+}

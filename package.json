@@ -6,7 +6,10 @@
   "description": "Personal Astro blog for JY Terence Kim.",
   "scripts": {
     "dev": "astro dev",
-    "build": "astro check && astro build && pagefind --site dist --force-language ko && rm -rf public/pagefind && cp -r dist/pagefind public/",
+    "build": "node scripts/fetch-lps.mjs --incremental && astro check && astro build && pagefind --site dist --force-language ko && rm -rf public/pagefind && cp -r dist/pagefind public/",
+    "sync:lps": "node scripts/fetch-lps.mjs",
+    "sync:lps:retry": "node scripts/fetch-lps.mjs --retry-misses",
+    "sync:lps:audit": "node scripts/fetch-lps.mjs --audit",
     "preview": "astro preview",
     "sync": "astro sync",
     "astro": "astro",
